@@ -1,4 +1,4 @@
-## 💀 Bugs I'm trying to work out 💀:
+## 💀 Bugs 💀:
 * Sometimes(rare/intermittent) the snake will crash into its own direction even though I tried to prevent this from happening. Control code for fast changes within the 10th sec interval will not prevent a self impact.
 * Sometimes(rare/intermittent) coloured dots will randomly appear in info table. Not sure why, guessing a script order issue.
 ## 🎯 Roadmap 🎯:
